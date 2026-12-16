@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Контакти</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #101426;
+    color: white;
+}
+
+header {
+    background: #1c2545;
+    padding: 30px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+header p {
+    color: #c5c9e8;
+}
+
+nav {
+    background: #171d35;
+    padding: 16px 8%;
+    display: flex;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #a99cff;
+}
+
+main {
+    max-width: 1050px;
+    margin: 65px auto;
+    padding: 20px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.intro h2 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.intro p {
+    color: #b8bfdc;
+    font-size: 17px;
+}
+
+.contact-card {
+    background: #1c2545;
+    border: 1px solid #343e67;
+    border-radius: 22px;
+    padding: 45px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.25);
+}
+
+.contact-info h3 {
+    font-size: 25px;
+    color: #a99cff;
+}
+
+.contact-info p {
+    color: #d0d5ed;
+    line-height: 1.8;
+}
+
+.info-item {
+    background: #293456;
+    padding: 16px;
+    border-radius: 12px;
+    margin-top: 15px;
+}
+
+.info-item strong {
+    color: #b7aaff;
+}
+
+.project-box {
+    background: linear-gradient(135deg, #5146c8, #7966e8);
+    padding: 30px;
+    border-radius: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.project-box h3 {
+    font-size: 26px;
+    margin-top: 0;
+}
+
+.project-box p {
+    line-height: 1.7;
+}
+
+.project-box span {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+footer {
+    text-align: center;
+    color: #929bbd;
+    padding: 25px;
+}
+
+@media (max-width: 700px) {
+    .contact-card {
+        grid-template-columns: 1fr;
+        padding: 25px;
+    }
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Контакти</h1>
+    <p>Зв'язок з автором сайту</p>
+</header>
+
+<nav>
+    <a href="index.html">Головна</a>
+    <a href="learning.html">Навчання</a>
+    <a href="work.html">Робота</a>
+    <a href="tools.html">Інструменти</a>
+    <a href="quiz.html">Тести</a>
+    <a href="contacts.html">Контакти</a>
+</nav>
+
+<main>
+
+    <div class="intro">
+        <h2>Зв'яжіться зі мною</h2>
+        <p>Дякую, що відвідали мій сайт про гейміфікацію!</p>
+    </div>
+
+    <div class="contact-card">
+
+       
+<div class="contact-info">
+    <h3>Інформація про авторів</h3>
+    <p>Автори навчального проєкту про гейміфікацію.</p>
+
+    <div class="info-item">
+        <strong>Автор:</strong> Денис
+        <br>
+        <strong>Email:</strong>
+        <a href="mailto:denys.kuryshchuk@kpk-lp.com.ua" style="color:#b7aaff;">
+            denys.kuryshchuk@kpk-lp.com.ua
+        </a>
+    </div>
+
+    <div class="info-item">
+        <strong>Автор:</strong> Матвій
+        <br>
+        <strong>Email:</strong>
+        <a href="mailto:matvii.sorych@kpk-lp.com.ua" style="color:#b7aaff;">
+            matvii.sorych@kpk-lp.com.ua
+        </a>
+    </div>
+
+    <div class="info-item">
+        <strong>Тема:</strong> Гейміфікація в навчанні та роботі
+    </div>
+
+    <div class="info-item">
+        <strong>Призначення:</strong> Навчальний проєкт
+    </div>
+</div>
+
+
+        <div class="project-box">
+            <span>🎮</span>
+            <h3>Дякую за увагу!</h3>
+            <p>
+                Сподіваюся, цей сайт допоміг вам краще зрозуміти,
+                як ігрові елементи можуть зробити навчання
+                та роботу цікавішими й ефективнішими.
+            </p>
+        </div>
+
+    </div>
+
+</main>
+
+<footer>
+    © 2026 Навчальний проєкт «Гейміфікація»
+</footer>
+
+</body>
+</html>
+

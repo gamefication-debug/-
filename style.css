@@ -1,0 +1,467 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #101426;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* МЕНЮ */
+
+header {
+    background: #191f39;
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #9877ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #9877ff;
+}
+
+/* ГОЛОВНИЙ БЛОК */
+
+.hero {
+    min-height: 550px;
+    padding: 60px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background: linear-gradient(
+        120deg,
+        #171b39,
+        #30245b
+    );
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.small-title {
+    color: #5ee2d0;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    display: block;
+    color: #9877ff;
+}
+
+.hero-text p {
+    color: #c3c7da;
+    line-height: 1.8;
+}
+
+.hero-image img {
+    width: 450px;
+    max-width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px #0008;
+}
+
+/* КНОПКА */
+
+.button {
+    display: inline-block;
+    background: #9877ff;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 10px;
+    margin-top: 25px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #7051d8;
+    transform: scale(1.05);
+}
+
+/* ПРО ГЕЙМІФІКАЦІЮ */
+
+.about {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.about h2 {
+    color: #9877ff;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    color: #c3c7da;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* КАРТКИ */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 30px 7% 70px;
+}
+
+.card {
+    background: #1c2442;
+    width: 280px;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    background: #30385e;
+}
+
+.card h3 {
+    color: #5ee2d0;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #c3c7da;
+    line-height: 1.6;
+}
+
+/* БАНЕР */
+
+.banner {
+    background: linear-gradient(
+        100deg,
+        #593a9d,
+        #236b78
+    );
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.banner h2 {
+    margin-bottom: 15px;
+}
+
+.banner p {
+    color: #e0e5ff;
+}
+
+/* ПІДВАЛ */
+
+footer {
+    background: #191f39;
+    text-align: center;
+    padding: 30px;
+    color: #aaaec5;
+}
+
+/* ІНШІ СТОРІНКИ */
+
+.page-title {
+    text-align: center;
+    padding: 75px 20px;
+    background: #24204b;
+}
+
+.page-title h1 {
+    color: #9877ff;
+    font-size: 42px;
+}
+
+.content {
+    max-width: 1000px;
+    margin: auto;
+    padding: 60px 25px;
+    line-height: 1.8;
+}
+
+.content img {
+    width: 100%;
+    border-radius: 15px;
+    margin: 25px 0;
+}
+
+/* ТЕСТ */
+
+.quiz-box {
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #1c2442;
+    border-radius: 15px;
+}
+
+.answer {
+    display: block;
+    width: 100%;
+    margin: 12px 0;
+    padding: 15px;
+    background: #30385e;
+    color: white;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.answer:hover {
+    background: #7051d8;
+}
+
+@media(max-width: 800px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 7px;
+        display: inline-block;
+    }
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+
+/* ПОВІДОМЛЕННЯ */
+
+.correct-text {
+    color: #35e69b;
+    font-weight: bold;
+    font-size: 18px;
+    margin: 20px 0;
+}
+
+.wrong-text {
+    color: #ff7777;
+    font-weight: bold;
+    font-size: 18px;
+    margin: 20px 0;
+}
+
+.button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+
+.answer {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    background: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.answer:hover {
+    background: #eeeeee;
+}
+
+.answer.right {
+    background-color: #28a745;
+    color: white;
+    border-color: #168532;
+}
+
+.answer.wrong {
+    background-color: #dc3545;
+    color: white;
+    border-color: #b02a37;
+}
+
+.answer:disabled {
+    cursor: default;
+    opacity: 1;
+}/* Фінальна стилізація сайту */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f5ff;
+    color: #252b45;
+}
+
+/* Блоки відео та аудіо */
+
+.media-section {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.10);
+}
+
+.media-section h2 {
+    color: #5146c8;
+    margin-bottom: 15px;
+}
+
+.media-section p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.media-section video {
+    display: block;
+    width: 100%;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.media-section audio {
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* Вирівнювання елементів через Flexbox */
+
+.media-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Кнопки */
+
+button {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.04);
+}
+
+/* Адаптація для телефонів */
+
+@media (max-width: 600px) {
+    .media-section {
+        margin: 20px 10px;
+        padding: 18px;
+    }
+}.video-description {
+    font-size: 18px;
+    color: #5146c8;
+    font-weight: bold;
+    text-align: center;
+    margin: 15px 0 20px;
+}.media-section {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+.media-section h2 {
+    text-align: center;
+    color: #5146c8;
+    margin: 25px 0 15px;
+}
+
+.video-description {
+    text-align: center;
+    font-size: 18px;
+    color: #5146c8;
+    font-weight: bold;
+    margin: 15px 0 20px;
+}
+
+.video-container {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.audio-box {
+    background: #f1f1ff;
+    padding: 22px;
+    border-radius: 15px;
+    margin-top: 15px;
+}
+
+.audio-box audio {
+    width: 100%;
+}.audio-box {
+    background: #f1f1ff;
+    padding: 25px;
+    border-radius: 15px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.audio-box audio {
+    width: 100%;
+    max-width: 500px;
+    margin-top: 15px;
+}.answer.right {
+    background: #28a745 !important;
+    color: white !important;
+    border: 2px solid #168532 !important;
+}
+
+.answer.wrong {
+    background: #dc3545 !important;
+    color: white !important;
+    border: 2px solid #b02a37 !important;
+}
+
+.answer:disabled {
+    opacity: 1 !important;
+}
